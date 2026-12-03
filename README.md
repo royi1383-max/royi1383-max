@@ -1,28 +1,10 @@
-## Hi, I'm Royi Nahum 👋
+## Projects in data analytics, finance and applied AI
 
-**Business & data analyst and operations project manager, based in Tel Aviv.**
-I turn messy operational and business data into decisions: analysis in SQL and Python, KPIs and dashboards, process improvement, and AI tools that remove manual work.
-
-- 📊 **Analytics:** SQL (BigQuery, DuckDB), Python (pandas), Power BI (DAX), Excel
-- ⚙️ **Operations:** process analysis, field work, KPIs and SLAs, recommendations to senior management
-- 🤖 **AI:** building with Claude Code and the Claude API: agents with tool use, RAG, automation
-- 🎓 B.Sc. Industrial Engineering & Management (Information Systems), HIT
-
-### Featured projects
-
-| Project | What it shows |
+| Project | What it does |
 |---|---|
-| [**AI Job Search Assistant**](https://github.com/royi1383-max/ai-job-search-assistant) | A personal job-search engine: 20+ sources, cross-source de-duplication, profile-based fit scoring that learns from feedback, and Claude-tailored CVs and cover letters. Python, Streamlit |
-| [**Investment Analysis Dashboard**](https://github.com/royi1383-max/investment-analysis-dashboard) | Stock and ETF research dashboard with an AI agent that builds portfolios through tool use, plus backtesting against SPY. Python, Streamlit |
+| [**AI Job Search Assistant**](https://github.com/royi1383-max/ai-job-search-assistant) | Collects job postings from 20+ sources, removes duplicates, scores each job against a profile, and uses Claude to tailor CVs and cover letters |
+| [**Investment Analysis Dashboard**](https://github.com/royi1383-max/investment-analysis-dashboard) | Stock and ETF research dashboard with an AI agent that builds portfolios, and backtesting against the S&P 500 |
 | [**ENLT DCF Model**](https://github.com/royi1383-max/enlt-dcf-model) | A 5-scenario, probability-weighted DCF valuation of Enlight Renewable Energy, built from real filings |
-| [**Claude Learning Artifacts Kit**](https://github.com/royi1383-max/claude-learning-artifacts-kit) | Claude Code skills and agents that turn a course, PDF or slides into an interactive study page (EN/HE) |
+| [**Claude Learning Artifacts Kit**](https://github.com/royi1383-max/claude-learning-artifacts-kit) | Claude Code skills and agents that turn a course, PDF or slides into an interactive study page |
 
-*In progress:* an end-to-end analytics study of 3.4M grocery orders (Instacart): data tests, CI, dbt staging, then customer behavior, basket analysis and prediction.
-
-### How I work
-
-I build with AI as a pair programmer: I define the problem, the rules and the checks, review every result, and iterate from real use. Each README says what is mine and what comes from elsewhere.
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/royi-nahum-business-analyst)
+Each repository's README explains the problem, how it works and how to run it.
